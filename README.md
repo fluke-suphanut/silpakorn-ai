@@ -1,5 +1,7 @@
 # silpakorn-ai
 
+![Banner: three easels with a blank canvas, a mustard canvas with a speech bubble and a red canvas, and a paintbrush](docs/banner.png)
+
 A Next.js starter site with three placeholder pages for a planned AI chatbot.
 
 Portfolio: https://suphanut.pages.dev
