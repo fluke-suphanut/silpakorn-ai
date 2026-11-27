@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# silpakorn-ai
 
-## Getting Started
+A Next.js starter site with three placeholder pages for a planned AI chatbot.
 
-First, run the development server:
+Portfolio: https://suphanut.pages.dev
+
+## What it does
+
+- Serves three static pages with the Next.js App Router:
+  - `/`: the home page, titled "Welcome to AI Chatbot with LangChain & Next.js".
+  - `/about`: an "About Us" placeholder page.
+  - `/contact`: a "Contact Us" placeholder page.
+- Loads the Geist and Geist Mono fonts with `next/font`.
+- Sets light and dark colours in `src/app/globals.css` from the system colour scheme.
+
+## Why
+
+The package name (`aichatbot-langchain-nextjs`) and the home page title show that
+the project is the start of an AI chatbot built with LangChain and Next.js.
+No file in the repository states more about its purpose.
+
+## Tech stack
+
+- Next.js 15.5 (App Router)
+- React 19.1
+- TypeScript 5
+- Tailwind CSS 4 (through PostCSS)
+- ESLint 9 with `eslint-config-next`
+
+## How to run
+
+You need Node.js 18.18 or later, which Next.js 15 requires, and npm.
+The app reads no environment variables.
+
+1. Install the dependencies from `package-lock.json`:
+
+   ```bash
+   npm ci
+   ```
+
+2. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+3. Open `http://localhost:3000` in a browser.
+
+To make and serve a production build:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run build
+npm run start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+To check the code with ESLint:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run lint
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Example
 
-## Learn More
+With the development server running, request the about page:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+curl -s http://localhost:3000/about | grep -o "<h1>[^<]*</h1>"
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The output is `<h1>About Us</h1>`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Limits
 
-## Deploy on Vercel
+- The project has no chatbot, no AI model calls and no LangChain dependency yet.
+  Only the page title and package name refer to them.
+- The pages contain placeholder text only. They have no links to each other.
+- The page metadata still uses the create-next-app defaults
+  ("Create Next App").
+- The pages use no Tailwind utility classes yet.
+- The project has no tests.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Licence
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This repository has no licence file, so default copyright applies.
