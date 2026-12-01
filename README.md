@@ -90,7 +90,6 @@ The output is `<h1>About Us</h1>`.
 | `src/app/contact/page.tsx` | Contact page (`/contact`). |
 | `src/app/globals.css` | Tailwind import and light/dark colour variables. |
 | `public/` | Default SVG icons from create-next-app. No page uses them. |
-| `docs/` | Image assets for the repository. |
 | `eslint.config.mjs` | ESLint config that extends `next/core-web-vitals` and `next/typescript`. |
 
 ## Testing & Evaluation
